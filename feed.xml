@@ -3,35 +3,7 @@
 <title>行业情报日报 · 半导体/光通信/物理AI/AI算力与资本</title>
 <link>https://sunmujie37.github.io/industry-intel/</link>
 <description>每日行业情报追踪，仅基于公开信息。</description>
-<lastBuildDate>Tue, 01 Dec 2026 18:03:07 +0800</lastBuildDate>
-<item>
-<title>[2026-12-01] 11月官方PMI：制造业49.4%</title>
-<link>PMI，宏观政策，内需</link>
-<guid>PMI，宏观政策，内需</guid>
-<description>统计局11月30日公布，制造业PMI 49.4%（前值49.3%）、连续处于荣枯线下，非制造业49.7%，综合PMI产出指数50.0%（财新 2026-11-30｜https://economy.caixin.com/2026-11-30/102509882.html）</description>
-<pubDate>Tue, 01 Dec 2026 09:00:00 +0800</pubDate>
-</item>
-<item>
-<title>[2026-12-01] 伊朗恰巴哈尔、贾斯克两地11月30日晚传出爆炸声</title>
-<link>伊朗，地缘冲突，霍尔木兹海峡</link>
-<guid>伊朗，地缘冲突，霍尔木兹海峡</guid>
-<description>恰巴哈尔市与霍尔木兹甘省贾斯克市先后传出爆炸声，恰巴哈尔为&quot;正义军&quot;炸弹爆炸事件、暂无人员伤亡报告，贾斯克爆炸性质暂未查明（财联社 2026-12-01（转新华社/法尔斯通讯社）｜https://www.cls.cn/subject/10986）</description>
-<pubDate>Tue, 01 Dec 2026 09:00:00 +0800</pubDate>
-</item>
-<item>
-<title>[2026-12-01] 隔夜美股11月收官：道指微涨，纳指+1.45%</title>
-<link>美股，月收官，贵金属</link>
-<guid>美股，月收官，贵金属</guid>
-<description>美东11月30日道指+0.10%报50823.73点，纳指+1.45%报24479.21点，标普500 +0.65%报7344.73点；11月道指累跌1.83%、纳指累跌3.77%、标普累跌约3.1%；COMEX黄金11月累跌5.96%报3653.2美元/盎司，白银累跌12.12%（中新经纬/财联社 2026-12-01｜https://www.jwview.com/jingwei/html/12-01/698989.shtml）</description>
-<pubDate>Tue, 01 Dec 2026 09:00:00 +0800</pubDate>
-</item>
-<item>
-<title>[2026-12-01] Anthropic推迟下一代模型预训练，呼吁国会立法限速</title>
-<link>Anthropic，AI安全，监管立法</link>
-<guid>Anthropic，AI安全，监管立法</guid>
-<description>CEO Dario Amodei发文宣布下一代模型预训练从11月推迟至次年1月（至少延后六周），呼吁立法为前沿训练设60-90天强制等待期，并披露破解ML-KEM加密算法的密码学突破；周一Anthropic股价+15.86%创新高（财联社环球市场/每日经济新闻 2026-12-01｜https://m.cls.cn/detail/2548881）</description>
-<pubDate>Tue, 01 Dec 2026 09:00:00 +0800</pubDate>
-</item>
+<lastBuildDate>Tue, 01 Dec 2026 18:16:07 +0800</lastBuildDate>
 <item>
 <title>[2026-12-01] 黄仁勋周二赴美国国会山作证</title>
 <link>英伟达，黄仁勋，美国国会，科技博弈</link>
@@ -40,17 +12,31 @@
 <pubDate>Tue, 01 Dec 2026 09:00:00 +0800</pubDate>
 </item>
 <item>
-<title>[2026-12-01] 存储芯片股隔夜领涨美股</title>
-<link>美光，SK海力士，存储涨价，希捷</link>
-<guid>美光，SK海力士，存储涨价，希捷</guid>
-<description>美东11月30日希捷、西部数据涨超10%，美光、SK海力士涨超6%，闪迪涨超5%；存储超级周期交易在美股11月调整后率先修复（中新经纬 2026-12-01｜https://www.jwview.com/jingwei/html/12-01/698989.shtml）</description>
+<title>[2026-12-01] A股12月首个交易日缩量收跌：科创50跌超3%</title>
+<link>A股，缩量调整，科创50</link>
+<guid>A股，缩量调整，科创50</guid>
+<description>沪指-0.58%、深成指-1.37%、创业板指-2.88%、科创50跌超3%，全天成交1.9万亿元（较前一日缩量4242亿），超3900股下跌；机器人、AI漫剧、算力硬件、半导体等前期热门赛道集体回调，房地产、稀土、合成生物逆势活跃（财联社 2026-12-01｜https://cj.sina.cn/articles/view/2868676035/aafc85c30200208r2）</description>
 <pubDate>Tue, 01 Dec 2026 09:00:00 +0800</pubDate>
 </item>
 <item>
-<title>[2026-12-01] 半导体设备ETF盘前折价6.9%，中证半导上周五收涨17.6%</title>
-<link>半导体设备，ETF溢价，跨年行情</link>
-<guid>半导体设备，ETF溢价，跨年行情</guid>
-<description>半导体设备ETF招商（561980）11月30日盘前折价约6.9%，其标的中证半导指数前一交易日（11月28日）全天收涨17.6%，ETF年内已四度涨停；财通证券称&quot;跨年行情或已启动&quot;，中信建投提示高溢价风险（同花顺 2026-11-30｜https://m.10jqka.com.cn/20261130/c682339791.shtml）</description>
+<title>[2026-12-01] 两部门印发《虚拟电厂参与电力市场交易工作指引》</title>
+<link>虚拟电厂，电力市场，算力电力协同</link>
+<guid>虚拟电厂，电力市场，算力电力协同</guid>
+<description>国家发改委、能源局联合印发，支持虚拟电厂以独立主体身份“报量报价”参与电力现货市场，公平参与电能量、辅助服务、需求响应等各类交易（财联社 2026-12-01｜https://cj.sina.cn/articles/view/2868676035/aafc85c30200208r2）</description>
+<pubDate>Tue, 01 Dec 2026 09:00:00 +0800</pubDate>
+</item>
+<item>
+<title>[2026-12-01] OpenAI与深圳签约拓展海外AI业务</title>
+<link>OpenAI，深圳，AI治理</link>
+<guid>OpenAI，深圳，AI治理</guid>
+<description>合作涵盖大模型合作、解决方案落地与产业生态建设；此前北京率先与OpenAI开展合作，上海引资4.7亿美元；OpenAI表示愿与中国开展更多合作（中国证券报/新浪财经 2026-11-30｜https://finance.sina.com.cn/stock/relnews/cn/2026-11-30/doc-iniwckax9740629.shtml）</description>
+<pubDate>Tue, 01 Dec 2026 09:00:00 +0800</pubDate>
+</item>
+<item>
+<title>[2026-12-01] 外交部：对法国等49国单方面免签政策延长至2028年底</title>
+<link>免签，出入境，消费</link>
+<guid>免签，出入境，消费</guid>
+<description>为进一步便利中外人员往来，中方决定将对法国、德国、意大利等49国的单方面免签政策延长至2028年12月31日（财联社 2026-12-01｜https://cj.sina.cn/articles/view/2868676035/aafc85c30200208r2）</description>
 <pubDate>Tue, 01 Dec 2026 09:00:00 +0800</pubDate>
 </item>
 <item>
@@ -61,45 +47,73 @@
 <pubDate>Tue, 01 Dec 2026 09:00:00 +0800</pubDate>
 </item>
 <item>
-<title>[2026-12-01] 美股光通信股隔夜普涨</title>
-<link>Coherent，Lumentum，光通信，CPO</link>
-<guid>Coherent，Lumentum，光通信，CPO</guid>
-<description>美东11月30日Coherent涨超8%，Ciena、Lumentum涨超7%，康宁、迈威尔涨超3%；光互连与CPO链条在海外资金轮动中持续受益（中新经纬 2026-12-01｜https://www.jwview.com/jingwei/html/12-01/698989.shtml）</description>
+<title>[2026-12-01] TrendForce：NAND合约价23个月来首次下跌</title>
+<link>NAND，DRAM，存储周期</link>
+<guid>NAND，DRAM，存储周期</guid>
+<description>11月通用型NAND（128Gb MLC）合约价28.2美元、环比下降8%，为23个月来首次下跌；通用型DRAM（DDR5 16Gb）合约价11.2美元、环比+1.8%续创新高，但涨幅较10月大幅收窄；机构判断此轮存储超级周期顶点或落在2026H1至Q3之间（财联社 2026-12-01｜https://www.cls.cn/detail/2549645）</description>
 <pubDate>Tue, 01 Dec 2026 09:00:00 +0800</pubDate>
 </item>
 <item>
-<title>[2026-12-01] 新易盛：1.6T大规模放量、NPO 2027年批量出货</title>
-<link>新易盛，1.6T，NPO</link>
-<guid>新易盛，1.6T，NPO</guid>
-<description>11月18日公告称客户光模块需求指引明确、在手订单充足、无砍单；800G与1.6T为主力产品，1.6T已进入大规模放量阶段，成都与泰国基地快速扩产（公司公告（中华网/新浪转载）2026-11-19｜https://news.china.com/socialgd/10000169/20261119/49886496.html）</description>
+<title>[2026-12-01] 小米YU7 GT宣布涨价：内存实在太贵</title>
+<link>小米，存储涨价，终端传导</link>
+<guid>小米，存储涨价，终端传导</guid>
+<description>雷军宣布YU7 GT自2027年1月1日零时起售价上调至40.99万元起（此前为39.9万元起），主因内存价格大幅上涨推高整车BOM成本（CFM闪存市场 2026-12-01｜https://www.chinaflashmarket.com/）</description>
 <pubDate>Tue, 01 Dec 2026 09:00:00 +0800</pubDate>
 </item>
 <item>
-<title>[2026-12-01] 中际旭创：董事长提议回购20亿至40亿元</title>
-<link>中际旭创，回购，光模块</link>
-<guid>中际旭创，回购，光模块</guid>
-<description>11月18日晚间公告，拟以集中竞价回购A股用于股权激励或维护股东权益，回购价格不超过前30交易日均价的150%（公司公告（中华网转载）2026-11-19｜https://news.china.com/socialgd/10000169/20261119/49886496.html）</description>
+<title>[2026-12-01] 存储已成手机最贵元器件：BOM占比升至42%-49%</title>
+<link>存储BOM，苹果，手机成本</link>
+<guid>存储BOM，苹果，手机成本</guid>
+<description>研究机构数据：DRAM+NAND合计占手机BOM比重从2025Q1约13%升至2026Q2的42%-49%，超越SoC成为最贵单一元器件；苹果拟因存储涨价将2027年iPhone出货目标下调5.6%至2.2亿台（证券时报 2026-11-28｜https://finance.eastmoney.com/a/202611283942399982.html）</description>
 <pubDate>Tue, 01 Dec 2026 09:00:00 +0800</pubDate>
 </item>
 <item>
-<title>[2026-12-01] 机器人量产梯队分化：万台级仅两家，零部件&quot;卖铲人&quot;逻辑占优</title>
-<link>人形机器人，减速器，丝杠，量产</link>
-<guid>人形机器人，减速器，丝杠，量产</guid>
-<description>界面新闻梳理：量产万台级整机仅特斯拉、宇树两家，千台级三家、百台级两家；优必选上半年出货已超上年全年，智元、宇树、乐聚、银河通用上半年出货分别达去年全年的152%、94%、76%、82%；全尺寸占比普遍低于15%，结构件最先受益、减速器与丝杠弹性待全尺寸放量兑现（界面新闻 2026-11-25｜https://www.jiemian.com/article/15368129.html）</description>
+<title>[2026-12-01] 今日盘面：光模块/CPO随算力硬件集体回调</title>
+<link>光模块，CPO，盘面</link>
+<guid>光模块，CPO，盘面</guid>
+<description>12月1日A股光通信、CPO概念跟随算力硬件板块调整，前期高位人气股走弱；与前夜美股Coherent、Lumentum大涨形成内外分化（财联社 2026-12-01｜https://cj.sina.cn/articles/view/2868676035/aafc85c30200208r2）</description>
+<pubDate>Tue, 01 Dec 2026 09:00:00 +0800</pubDate>
+</item>
+<item>
+<title>[2026-12-01] 国内NPO超节点落地加速：华为、阿里、腾讯先后入局</title>
+<link>NPO，超节点，光互连</link>
+<guid>NPO，超节点，光互连</guid>
+<description>华为9月发布全球首个NPO超节点昇腾960（面向十万亿参数模型训练推理）；阿里云磐久AL64实现SNPO落地、为全球首款；腾讯云宣布自2026年Q4起部署NPO超级节点（c114光通信Pro 2026-11-02｜https://www.c114.net.cn/module/134820.html）</description>
+<pubDate>Tue, 01 Dec 2026 09:00:00 +0800</pubDate>
+</item>
+<item>
+<title>[2026-12-01] 光互连市场六年十倍：2024年137亿美元增至2030年1444亿美元</title>
+<link>硅光，CPO，光互连市场</link>
+<guid>硅光，CPO，光互连市场</guid>
+<description>硅光预计占AI数据中心光互连营收63.7%；英特尔12英寸磷化铟独家量产权为硅光子时代铺路；高盛预计2028年CPO渗透率29%，1.6T可插拔订单已排至2028年，CPO与可插拔被共识为增量而非替代（c114光通信Pro 2026-11-02｜https://www.c114.net.cn/module/134820.html）</description>
 <pubDate>Tue, 01 Dec 2026 09:00:00 +0800</pubDate>
 </item>
 <item>
 <title>[2026-12-01] 产业锚点：四大AI公司一周集中发布机器人控制模型</title>
 <link>物理AI，机器人大模型，谷歌DeepMind</link>
 <guid>物理AI，机器人大模型，谷歌DeepMind</guid>
-<description>11月上中旬，苹果、英伟达、Anthropic、谷歌DeepMind在一周内先后发布人形机器人控制模型，物理AI&quot;大脑&quot;竞争白热化（中财网 2026-11-15（中期锚点）｜https://www.cfi.cn/p20261115000107.html）</description>
+<description>11月上中旬，苹果、英伟达、Anthropic、谷歌DeepMind在一周内先后发布人形机器人控制模型，物理AI“大脑”竞争白热化（中财网 2026-11-15（中期锚点）｜https://www.cfi.cn/p20261115000107.html）</description>
 <pubDate>Tue, 01 Dec 2026 09:00:00 +0800</pubDate>
 </item>
 <item>
-<title>[2026-12-01] 英伟达宣布以色列AI基建计划：2030年前部署超20万颗芯片</title>
-<link>英伟达，以色列，AI基础设施</link>
-<guid>英伟达，以色列，AI基础设施</guid>
-<description>项目耗资数十亿美元，Crusoe、Highrise AI、Nebius、SDS AI四家采购，为以色列国家级AI基础设施；黄仁勋同赴国会山（财联社环球市场 2026-12-01｜https://m.cls.cn/detail/2548881）</description>
+<title>[2026-12-01] 2026硅谷人形机器人峰会今日开幕：Optimus Gen 3或实机展示</title>
+<link>人形机器人，特斯拉Optimus，Figure</link>
+<guid>人形机器人，特斯拉Optimus，Figure</guid>
+<description>峰会于12月1-2日举行，特斯拉为重要合作伙伴，Gen 3 Optimus计划实机展示；Figure、Agility、Apptronik、宇树等数十家整机与零部件企业出席，议题涵盖量产爬坡、世界模型与具身智能（RoboTech Asia 2026-11-30｜https://www.robotechasia.com/zh-cn/media/hyxw/2026/11/2.html）</description>
+<pubDate>Tue, 01 Dec 2026 09:00:00 +0800</pubDate>
+</item>
+<item>
+<title>[2026-12-01] 商务部对部分腿式（四足）机器人实施出口管制</title>
+<link>出口管制，四足机器人，宇树</link>
+<guid>出口管制，四足机器人，宇树</guid>
+<description>12月1日市场消息：商务部对部分腿式机器人实施出口管制；当日早盘A股AI硬件板块一度集体走强（金融界 2026-12-01｜https://m.jrj.com.cn/madapter/stock/2026/12/01083359328674.shtml）</description>
+<pubDate>Tue, 01 Dec 2026 09:00:00 +0800</pubDate>
+</item>
+<item>
+<title>[2026-12-01] 马斯克：Optimus有望12-18个月内独立完成家务</title>
+<link>特斯拉Optimus，量产，马斯克</link>
+<guid>特斯拉Optimus，量产，马斯克</guid>
+<description>弗里蒙特工厂当前周产数百台、仅为2026Q2目标的十分之一；计划2029年底部署100万台、2030-2040年每年部署10亿台；马斯克称“If I had to guess, next 12-18 months, it will be able to do chores entirely on its own”（c114 2026-11-19｜https://www.c114.net.cn/industry/149173.html）</description>
 <pubDate>Tue, 01 Dec 2026 09:00:00 +0800</pubDate>
 </item>
 <item>
@@ -107,6 +121,27 @@
 <link>谷歌，特斯拉，美股</link>
 <guid>谷歌，特斯拉，美股</guid>
 <description>美东11月30日大型科技股多数收涨，谷歌显著跑赢，市场对AI应用与自动驾驶叙事重新定价（中新经纬 2026-12-01｜https://www.jwview.com/jingwei/html/12-01/698989.shtml）</description>
+<pubDate>Tue, 01 Dec 2026 09:00:00 +0800</pubDate>
+</item>
+<item>
+<title>[2026-12-01] 英伟达宣布扩大国安与出口管制合规计划</title>
+<link>英伟达，出口管制，合规</link>
+<guid>英伟达，出口管制，合规</guid>
+<description>要求非美国新兴云服务商使用“车队智能”工具验证GPU身份及所在位置，配合商务部BIS审计；黄仁勋12月1日按原计划出席众议院三委员会闭门问询，其GTC华盛顿站主题演讲被迫移交其他高管，或为2009年GTC创办以来首次缺席（财新 2026-12-01｜https://www.caixin.com/2026-12-01/102510329.html）</description>
+<pubDate>Tue, 01 Dec 2026 09:00:00 +0800</pubDate>
+</item>
+<item>
+<title>[2026-12-01] 特朗普再挺黄仁勋：英伟达将推两款大幅领先Blackwell的新芯片</title>
+<link>英伟达，黄仁勋，新芯片</link>
+<guid>英伟达，黄仁勋，新芯片</guid>
+<description>当地时间11月29日公开表态支持黄仁勋，透露新款芯片性能将大幅领先当前量产的Blackwell架构芯片；12月1日黄仁勋出席众议院闭门问询、12月3日将出席参议院银行委员会公开听证（金融界（转央视财经）2026-12-01｜https://m.jrj.com.cn/madapter/stock/2026/12/01083359328674.shtml）</description>
+<pubDate>Tue, 01 Dec 2026 09:00:00 +0800</pubDate>
+</item>
+<item>
+<title>[2026-12-01] A股AI硬件股今日冲高回落</title>
+<link>AI硬件，A股，出口管制</link>
+<guid>AI硬件，A股，出口管制</guid>
+<description>12月1日早盘AI硬件板块受出口管制相关消息催化一度集体走强，午后随算力硬件赛道整体回落收跌（金融界 2026-12-01｜https://m.jrj.com.cn/madapter/stock/2026/12/01083359328674.shtml）</description>
 <pubDate>Tue, 01 Dec 2026 09:00:00 +0800</pubDate>
 </item>
 <item>
@@ -248,40 +283,5 @@
 <guid>美债，融资成本，数据中心</guid>
 <description>美10年期国债收益率从5.04%降至4.92%，高收益债利差从前周五323bp走阔至352bp，Q4与明年Q1财政部净市场化借款预计分别为6180亿与8000亿美元——数据中心项目的融资成本压力未解（财新 2026-11-23（同上）｜https://opinion.caixin.com/2026-11-23/102507705.html）</description>
 <pubDate>Mon, 30 Nov 2026 09:00:00 +0800</pubDate>
-</item>
-<item>
-<title>[2026-11-29] 美国10月核心PCE加速至3.3%，12月加息预期进一步强化</title>
-<link>https://finance.sina.com.cn/jjxw/2026-11-27/doc-inkaenea7807915.shtml</link>
-<guid>https://finance.sina.com.cn/jjxw/2026-11-27/doc-inkaenea7807915.shtml</guid>
-<description>美国10月核心PCE同比从3.1%升至3.3%，为2023年11月以来最高；叠加特朗普政府拟加征新关税，经济学家认为将增加美联储采取&quot;更激进紧缩立场&quot;的风险，市场已普遍定价12月加息25bp、明年Q1再加息（第一财经，2026-11-27）</description>
-<pubDate>Sun, 29 Nov 2026 09:00:00 +0800</pubDate>
-</item>
-<item>
-<title>[2026-11-29] USTR&quot;产能过剩&quot;301调查拟对14个经济体加征关税，对华税率上限20%并保留翻倍筹码</title>
-<link>https://international.caixin.com/2026-11-25/102508752.html</link>
-<guid>https://international.caixin.com/2026-11-25/102508752.html</guid>
-<description>美贸易代表办公室11月25日宣布拟议措施：中国一般输美商品最高20%（谈判破裂可升至40%）、越南最高35%、欧盟/韩国/瑞士/中国台湾15%起步；若实施将使美国实际关税税率从11.2%回升至13%以上（财新，2026-11-25）</description>
-<pubDate>Sun, 29 Nov 2026 09:00:00 +0800</pubDate>
-</item>
-<item>
-<title>[2026-11-29] 西班牙央行前行长德科斯获欧元区领导人支持，将接替拉加德出任欧洲央行行长</title>
-<link>https://www.readmarkets.com/news/archive/2026-11-26</link>
-<guid>https://www.readmarkets.com/news/archive/2026-11-26</guid>
-<description>德科斯（55岁）在欧盟理事会峰会上获得支持，任期八年，曾任BIS总经理、主持巴塞尔银行监管委员会；任命牵动欧元区货币政策走向，还需欧洲议会及欧央行理事会磋商确认（联合早报/CNBC，2026-11-26）</description>
-<pubDate>Sun, 29 Nov 2026 09:00:00 +0800</pubDate>
-</item>
-<item>
-<title>[2026-11-29] 美法院驳回存储三巨头反垄断诉讼撤诉申请；SK海力士称供不应求或延续至2030年</title>
-<link>https://mini.caixin.com/2026-11-29/102509743.html</link>
-<guid>https://mini.caixin.com/2026-11-29/102509743.html</guid>
-<description>美光、三星、SK海力士反垄断诉讼获准继续；SK海力士Q3营收104.6万亿韩元（同比+327.9%）、净利39.5万亿韩元，应付薪酬余额超15万亿韩元；Counterpoint预计2026-2028年DRAM产能增约50%，但部分内存芯片价格一年内已涨10倍，短缺预计至少持续至2028年（财新，2026-11-29）</description>
-<pubDate>Sun, 29 Nov 2026 09:00:00 +0800</pubDate>
-</item>
-<item>
-<title>[2026-11-29] 美三项涉华芯片法案推进：芯片安全法案/MATCH法案点名长鑫、长江存储、中芯国际、华虹、华为</title>
-<link>https://database.caixin.com/2026-11-28/102509487.html</link>
-<guid>https://database.caixin.com/2026-11-28/102509487.html</guid>
-<description>MATCH法案要求将浸没式DUV光刻机纳入全面管制并对上述中国厂商实施类&quot;实体清单&quot;限制；芯片安全法案已在众议院外委会全票通过、过关希望最大；荷兰政府游说反对限制ASML；同期英伟达黄仁勋辞去CEO后现身封面报道&quot;黄仁勋回归&quot;（财新周刊，2026-11-28/27）</description>
-<pubDate>Sun, 29 Nov 2026 09:00:00 +0800</pubDate>
 </item>
 </channel></rss>
